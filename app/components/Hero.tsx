@@ -21,14 +21,16 @@ export default function Hero() {
 					<span className="text-sm sm:text-base font-semibold text-rose-600">Whisper Walls</span>
 				</div>
 				<ul className="hidden md:flex items-center gap-8 text-sm text-gray-800/80">
-					<li><a href="#explore" className="hover:text-gray-900 underline underline-offset-4">Explore</a></li>
-					<li><a href="#working" className="hover:text-gray-900">Working</a></li>
-					<li><a href="#features" className="hover:text-gray-900">Features</a></li>
-					<li><a href="#download" className="hover:text-gray-900">Download</a></li>
+					<li><a href="/explore" className="hover:text-gray-900 underline underline-offset-4">Explore</a></li>
+					<li><a href="/discovery" className="hover:text-gray-900">💕 Discovery</a></li>
+					<li><a href="/scanner" className="hover:text-gray-900">📱 Scan</a></li>
+					<li><a href="/working" className="hover:text-gray-900">Working</a></li>
+					<li><a href="/features" className="hover:text-gray-900">Features</a></li>
+					<li><a href="/auth/login" className="hover:text-gray-900">Login</a></li>
 				</ul>
 				<div className="hidden sm:flex items-center gap-3">
-					<Link href="#login" className="px-3 py-2 rounded-lg bg-white text-gray-900 shadow-sm">Log In</Link>
-					<Link href="#signup" className="px-3 py-2 rounded-lg text-white brand-gradient shadow-sm">Sign Up</Link>
+					<Link href="/auth/login" className="px-3 py-2 rounded-lg bg-white text-gray-900 shadow-sm">Log In</Link>
+					<Link href="/auth/signup" className="px-3 py-2 rounded-lg text-white brand-gradient shadow-sm">Sign Up</Link>
 				</div>
 			</nav>
 
@@ -41,9 +43,9 @@ export default function Hero() {
 				<p className="mt-5 text-center text-base sm:text-lg text-gray-700 max-w-2xl mx-auto">
 					Leave anonymous notes tied to real-world places and discover serendipitous moments of connection.
 				</p>
-				<div className="mt-8 flex items-center justify-center gap-4">
+				<div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
 					<Link
-						href="#try"
+						href="/whispers"
 						className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-white brand-gradient shadow-md hover:opacity-95"
 					>
 						<span className="font-semibold lowercase">try now</span>
@@ -52,7 +54,19 @@ export default function Hero() {
 						</svg>
 					</Link>
 					<Link
-						href="#learn"
+						href="/discovery"
+						className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-purple-500 to-pink-500 text-white shadow-md hover:from-purple-600 hover:to-pink-600"
+					>
+						<span className="font-semibold">💕 Find Connections</span>
+					</Link>
+					<Link
+						href="/scanner"
+						className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-purple-500 text-white shadow-md hover:bg-purple-600"
+					>
+						<span className="font-semibold">📱 Scan & Discover</span>
+					</Link>
+					<Link
+						href="/features"
 						className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-rose-50 text-rose-700 shadow-sm hover:bg-rose-100"
 					>
 						<span className="font-semibold">Know more</span>
